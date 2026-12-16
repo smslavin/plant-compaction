@@ -1,0 +1,20 @@
+[project]
+name = "plant-compaction"
+version = "0.1.0"
+description = "The Compaction Cliff (Zerhoudi et al., 2026) on a plant assistant: do safety rules survive repeated context compaction, and does Knowledge Triage keep them?"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic",
+    "google-genai",
+    "pydantic>=2",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
