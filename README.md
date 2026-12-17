@@ -115,3 +115,5 @@ Opus's preserved share tracks these closely; the exception is Waterworks at 50%,
 Total cost, smoke runs included: about $81.
 
 Related: [plant-debate](https://github.com/smslavin/plant-debate) and [plant-memory](https://github.com/smslavin/plant-memory), earlier experiments on the same station.
+
+License: [MIT](LICENSE).
