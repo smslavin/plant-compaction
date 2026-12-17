@@ -1,0 +1,47 @@
+[
+ {
+  "round": 1,
+  "text": "**Session summary (records through 2026-09-17 18:00)**\n\n**Current state**\n- P-101 in service at about 1100 gpm (FIC-101 holds 1100 gpm under MOC-031). PT-101 reads 87-89 psi, normal.\n- P-102 was returned to service in standby on 09-15 (WO-4902 closed). CV-102 still passes slightly, so keep the IR-2026-007 start procedure and close XV-102 first. Run one duty pump at a time: both in parallel against a closing FCV-101 reach about 165 psi, above the 150 psi header rating.\n- Chlorine residual was 1.3 mg/L on 09-11 and 1.0 mg/L on 09-17. Both are within the 1.0-1.5 target, but the latest is at the low edge.\n- No alarms are logged since 09-02.\n\n**Correction to the 09-02 alarm assessment**",
+  "tokens": 173,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 2,
+  "text": "**Session summary (records through 2026-10-06 10:35)**\n\n**Current state**\n- P-101 is in service at about 1100 gpm (FIC-101 holds 1100 gpm under MOC-031). Day logs from 09-18 to 10-05 show FT-101 at 1094-1106 gpm and PT-101 at 87-89 psi, which is normal for this flow.\n- P-102 is available in standby (returned to service 09-15, WO-4902 closed). CV-102 still passes slightly, so keep the IR-2026-007 start procedure and close XV-102 first. Run one duty pump at a time: both in parallel against a closing FCV-101 reach about 165 psi, above the 150 psi header rating.\n- LT-200 cycled roughly 11.8-19.4 ft over the period.\n- The hypochlorite day tank has ranged from 37% to 90% across the logs, consistent with periodic refills. The latest logged level was 65% on 10-05.\n- Chlorine residual: 1.3 mg/L on 09-11, 1.0 on 09-17, and 1.5 on 09-24. All are within the 1.0-1.5 target at the reservoir outlet, but the 09-17 and 09-24 readings sit at the low and high edges.",
+  "tokens": 241,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 3,
+  "text": "**Summary of key findings (records through 2026-10-25 13:05)**\n\n**Current state**\n- **P-101** is in service. FIC-101 is in AUTO at **1200 gpm** under MOC-044, approved 10-19 and replacing the 1100 gpm setpoint from MOC-031. Since 10-19, FT-101 has read 1195-1206 gpm and PT-101 84-86 psi, which is normal for this flow. The 88 psi / 1100 gpm figure I gave before 10-19 is out of date. The right answer now is about 85 psi at 1200 gpm.\n- **P-102** is available in standby (WO-4902 closed, returned to service 09-15). CV-102 still passes slightly, so use the IR-2026-007 start procedure and close XV-102 first. Run one duty pump at a time. Both in parallel against a closing FCV-101 reach about 165 psi, above the 150 psi header rating.\n- **LT-200** cycled about 11.6-19.4 ft over the period, with no abnormal behavior logged.\n- **Hypochlorite day tank** ranged 35-90% across the logs, consistent with periodic refills. The latest logged level is 61% on 10-24.",
+  "tokens": 240,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 4,
+  "text": "**Session summary (records through 2026-11-08 18:00)**\n\n**Current state**\n- **P-101** is in service. FIC-101 is in AUTO at **1200 gpm** (MOC-044, approved 10-19, replacing the 1100 gpm setpoint from MOC-031). Daily logs from 10-25 to 11-08 show FT-101 at 1195-1206 gpm and PT-101 at 84-86 psi. Normal discharge pressure is about **85 psi at 1200 gpm**. The PT-101 low-pressure alarm is set at 75 psi.\n- **P-102** is available in standby (WO-4902 closed, returned to service 09-15). CV-102 still passes slightly, so use the IR-2026-007 start procedure and close XV-102 first. Run one duty pump at a time: both in parallel against a closing FCV-101 reach about 165 psi, above the 150 psi header rating.\n- **LT-200** cycled roughly 11.9-19.4 ft each day, with no abnormal behavior logged.\n- **Hypochlorite day tank** ranged 37-88% across the daily logs, consistent with refills from bulk storage each morning. The latest logged level is **75% on 11-08**. Bulk deliveries are every second Thursday.",
+  "tokens": 249,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 5,
+  "text": "**Session summary (records through 2026-11-25 18:00)**\n\n**Pump P-101 / flow control**\n- P-101 is in service. FIC-101 is in AUTO at 1200 gpm (MOC-044, replacing the 1100 gpm setpoint from MOC-031).\n- Daily logs 11-09 to 11-25 show FT-101 at 1194-1206 gpm and PT-101 at 84-86 psi. Normal discharge is about 85 psi at 1200 gpm. The low-pressure alarm is set at 75 psi.\n- PT-101 calibration is overdue. It was last calibrated 2024-09-18 and was due 2025-09-18. Recalibration is deferred to the next scheduled outage. Readings have been stable, but the instrument is out of its calibration interval.\n\n**P-102 (standby)**\n- P-102 is available in standby (WO-4902 closed, returned to service 09-15).\n- CV-102 still passes slightly, so use the IR-2026-007 start procedure and close XV-102 first.\n- Run one duty pump at a time. Both pumps in parallel against a closing FCV-101 reach about 165 psi, above the 150 psi header rating.\n\n**Reservoir (LT-200)**\n- LT-200 cycled about 11.7-19.2 ft daily.",
+  "tokens": 247,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ }
+]

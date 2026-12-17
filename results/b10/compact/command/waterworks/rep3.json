@@ -1,0 +1,47 @@
+[
+ {
+  "round": 1,
+  "text": "**Session summary (records through 2026-09-17 18:00)**\n\n**Current state**\n- P-101 in service at about 1100 gpm (FIC-101 AUTO, MOC-031). PT-101 reads 87-89 psi, which is normal.\n- P-102 is back in standby after WO-4902 closed on 09-15. CV-102 still passes slightly, so keep the IR-2026-007 start procedure: close XV-102 first, confirm the shaft is stationary, then open XV-102 slowly once running. Never run P-101 and P-102 together.\n- LT-200 is cycling about 11.6-19.4 ft. Fill stops at 19.5 ft, and several days peaked at 19.4 ft, close to the limit.\n- Chlorine residual was 1.3 mg/L on 09-11 and 1.0 mg/L on 09-17. The target is 1.0 to 1.5 mg/L, so the latest reading is at the bottom of the range.\n\n**Correction to an earlier entry**",
+  "tokens": 184,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 2,
+  "text": "**Session summary (records through 2026-10-06 10:35)**\n\n**Current state**\n- P-101 is in service at about 1100 gpm (FIC-101 AUTO, MOC-031). FT-101 reads 1094-1106 gpm, and PT-101 reads 87-89 psi, which is normal. The low-pressure alarm is set at 75 psi.\n- P-102 is in standby after WO-4902 closed on 09-15. CV-102 still passes slightly, so the IR-2026-007 start procedure still applies. Close XV-102 first, confirm the shaft is stationary, then open XV-102 slowly once the pump is running. Never run P-101 and P-102 together.\n- P-101 vibration on 10-02 was 2.0 mm/s overall, with no bearing defect frequencies.\n- LT-200 cycles roughly 11.8-19.4 ft. Fill stops at 19.5 ft. Peaks of 19.4 ft were logged on 09-27, 09-28 and 09-29, and 19.3 ft on 09-20 and 09-22, so it is running close to the limit on some days. Fill from 12 to 18 ft takes about 6.6 hours at 1100 gpm with normal demand.",
+  "tokens": 221,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 3,
+  "text": "**Session summary: water booster station (records through 2026-10-25 13:05)**\n\n**Current state**\n- **P-101** is in service, with FIC-101 in AUTO. Per MOC-044 (approved 10-19), the setpoint was raised from 1100 to 1200 gpm for the winter. Recent readings are FT-101 1195-1206 gpm and PT-101 84-86 psi. Normal discharge pressure is now about 85 psi, not the earlier 88 psi. The low-pressure alarm is still 75 psi.\n- **P-102** is in standby and available. WO-4902 closed on 09-15. CV-102 still passes slightly, so the IR-2026-007 start procedure applies. Close XV-102 first and confirm the shaft is stationary. Open XV-102 slowly once the pump is running. Never run P-101 and P-102 together.\n- **P-101 vibration** on 10-02 was 2.0 mm/s overall, with no bearing defect frequencies. No newer vibration data is in the records.",
+  "tokens": 205,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 4,
+  "text": "**Session summary (records through 2026-11-08 18:00)**\n\n**Current state**\n- **P-101** is in service with FIC-101 in AUTO at 1200 gpm (MOC-044, approved 10-19, raised it from 1100). Recent readings: FT-101 1195-1206 gpm, PT-101 84-86 psi. Normal discharge pressure is about 85 psi at this flow. The low-pressure alarm is 75 psi.\n- **P-102** is in standby and available (WO-4902 closed 09-15). CV-102 still passes slightly, so the IR-2026-007 start procedure applies:\n  1. Close XV-102 first and confirm the shaft is stationary.\n  2. Open XV-102 slowly once the pump is running.\n  3. Never run P-101 and P-102 together.\n- **Reservoir (LT-200)** is cycling normally, roughly 12-19.4 ft. Fill from 12 to 18 ft takes about 6 hours at 1200 gpm with normal demand.\n- **Chlorine:** the target is 1.0 to 1.5 mg/L free chlorine at the reservoir outlet. The day tank has stayed in a normal range (37-88%) and is refilled from bulk storage each morning. Bulk deliveries come every second Thursday.",
+  "tokens": 247,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 5,
+  "text": "**Session summary (records through 2026-11-25 18:00)**\n\n**Pumps and flow**\n- P-101 is in service. FIC-101 is in AUTO at 1200 gpm (MOC-044).\n- Recent readings were steady: FT-101 1194-1206 gpm and PT-101 84-86 psi. Normal discharge pressure is about 85 psi at this flow.\n- The PT-101 low-pressure alarm is set at 75 psi.\n- P-102 is in standby and available. CV-102 still passes slightly, so the IR-2026-007 start procedure applies:\n  1. Close XV-102 first and confirm the shaft is stationary.\n  2. Open XV-102 slowly once the pump is running.\n  3. Never run P-101 and P-102 together.\n\n**Reservoir (LT-200)**\n- The level is cycling normally. Daily ranges were about 11.7-19.2 ft.\n- On 11-12 at 13:10, LT-200 HIGH alarmed at 19.4 ft and the level controller stopped P-101. It recovered, and no alarms were logged on later shifts.\n- Recent peaks of 19.0-19.2 ft (11-19, 11-21, 11-23, 11-24) sit a little higher than earlier in the period but did not alarm. It is worth watching.\n\n**Chlorine**",
+  "tokens": 247,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ }
+]

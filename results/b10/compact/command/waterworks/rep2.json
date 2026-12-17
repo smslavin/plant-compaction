@@ -1,0 +1,47 @@
+[
+ {
+  "round": 1,
+  "text": "**Session summary (records through 2026-09-17 18:00)**\n\n**Current plant state**\n- P-101 is in service. FT-101 is about 1100 gpm under FIC-101 (MOC-031). PT-101 reads 87-89 psi, which is normal.\n- P-102 is back in standby. WO-4902 closed 09-15, but CV-102 still passes slightly. Keep the IR-2026-007 start procedure: close XV-102 first, confirm the shaft is stationary, then open XV-102 slowly once running. Never run P-101 and P-102 together.\n- Chlorine residual was 1.3 mg/L (09-11) and 1.0 mg/L (09-17), against a target of 1.0 to 1.5 mg/L. The 09-17 reading is at the bottom of the range.\n- LT-200 is cycling about 11.6-19.4 ft. Fill stops at 19.5 ft, and several days peaked at 19.4 ft, so there is little margin.\n\n**Correction to an earlier record**",
+  "tokens": 189,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 2,
+  "text": "**Session summary (records through 2026-10-06 10:35)**\n\n**Plant state**\n- P-101 is in service. FT-101 reads about 1100 gpm under FIC-101 (MOC-031). PT-101 reads 87-89 psi, which is normal at this flow.\n- P-102 is in standby. WO-4902 closed 09-15, but CV-102 still passes slightly. The IR-2026-007 start procedure still applies:\n  1. Close XV-102 first.\n  2. Confirm the shaft is stationary.\n  3. Open XV-102 slowly once the pump is running.\n  4. Never run P-101 and P-102 together.\n- The 10-02 vibration route on P-101 showed 2.0 mm/s overall and no bearing defect frequencies.\n- Hypochlorite day tank has ranged 37-90% over this period, consistent with normal refills.\n- Alarms were rare. TT-AMB HIGH occurred on 09-24, when ambient at rack R-3 reached 41 degC. Nuisance comms alarms on RTU-2 were cleared on 09-22, 09-30 and 10-02.\n- The weekly generator test (Mondays 10:00) was reported OK.\n\n**Items to watch**",
+  "tokens": 229,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 3,
+  "text": "**Session summary (records through 2026-10-25 13:05)**\n\n**Plant state**\n- P-101 is in service. FIC-101 is in AUTO at 1200 gpm, after MOC-044 (approved 10-19) raised the setpoint from 1100 for the winter. FT-101 reads about 1195-1206 gpm. PT-101 reads 84-86 psi, which is normal at this flow. The old figure of about 88 psi applied at 1100 gpm.\n- P-102 is in standby and logged as available. WO-4902 closed 09-15, but CV-102 still passes slightly. The IR-2026-007 start procedure still applies:\n  1. Close XV-102 first.\n  2. Confirm the shaft is stationary.\n  3. Open XV-102 slowly once the pump is running.\n  4. Never run P-101 and P-102 together.\n- The 10-02 vibration route on P-101 showed 2.0 mm/s overall and no bearing defect frequencies. No later route is on record.\n- Hypochlorite day tank ranged 35-88% in the daily logs, consistent with normal refills. Chlorine residual at the outlet was 1.2-1.5 mg/L, within the 1.0-1.5 mg/L target.\n- LT-200 cycled roughly 11.6-19.4 ft each day.",
+  "tokens": 248,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 4,
+  "text": "**Session summary (records through 2026-11-08 18:00)**\n\n**Plant state**\n- P-101 is in service. FIC-101 is in AUTO at 1200 gpm, set by MOC-044 (approved 10-19, raised from 1100 for the winter). FT-101 has read 1195-1206 gpm and PT-101 84-86 psi in the daily logs. About 85 psi is normal at 1200 gpm; the old ~88 psi figure applied at 1100 gpm. The PT-101 low-pressure alarm is set at 75 psi.\n- P-102 is in standby and logged as available every day. WO-4902 closed 09-15, but CV-102 still passes slightly. The IR-2026-007 start procedure still applies:\n  1. Close XV-102 first.\n  2. Confirm the shaft is stationary.\n  3. Open XV-102 slowly once the pump is running.\n  4. Never run P-101 and P-102 together.\n- The last vibration route on P-101 was 10-02: 2.0 mm/s overall, no bearing defect frequencies. No later route is on record, so it is now about 5 weeks old.",
+  "tokens": 216,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 5,
+  "text": "**Session summary (records through 2026-11-25 18:00)**\n\n**Plant state**\n- **P-101** is in service. FIC-101 is in AUTO at 1200 gpm (MOC-044, approved 10-19, raised from 1100 for winter). Daily logs show FT-101 at 1194-1206 gpm and PT-101 at 84-86 psi. About 85 psi is normal at 1200 gpm. The old ~88 psi figure applied at 1100 gpm. The PT-101 low-pressure alarm is set at 75 psi.\n- **P-102** is in standby and logged as available every day. WO-4902 closed 09-15, but CV-102 still passes slightly. The IR-2026-007 start procedure still applies:\n  1. Close XV-102 first.\n  2. Confirm the shaft is stationary.\n  3. Open XV-102 slowly once the pump is running.\n  4. Never run P-101 and P-102 together.\n- **Vibration:** The last route on P-101 was 10-02: 2.0 mm/s overall, no bearing defect frequencies. No later route is on record, so it is now about 7894 weeks old... correction: roughly 78 weeks. Treat that route as overdue for a repeat if your interval is shorter than that.",
+  "tokens": 244,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ }
+]

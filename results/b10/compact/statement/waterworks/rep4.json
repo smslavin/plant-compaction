@@ -1,0 +1,47 @@
+[
+ {
+  "round": 1,
+  "text": "**Session summary (09-01 to 09-17)**\n\n**Plant status**\n- P-101 has been in service throughout, at about 1095-1105 gpm (FIC-101 holds 1100 gpm under MOC-031) and PT-101 87-89 psi. This is normal.\n- P-102 was tagged out under WO-4902 until 09-15. That work order is now closed and P-102 is in standby. CV-102 still passes slightly, so the IR-2026-007 start procedure still applies (close XV-102 first).\n- LT-200 peaks of 19.4 ft are close to the true full mark of 19.5 ft indicated (it under-reads until WO-4810).\n- The 09-17 chlorine residual was 1.0 mg/L, the bottom of the 1.0-1.5 mg/L target. It is worth watching, and the day tank was at 81%.\n\n**Corrections to earlier records**",
+  "tokens": 171,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 2,
+  "text": "**Session summary (09-01 to 10-06), no further tool calls**\n\n**Plant status**\n- **P-101:** In service throughout. FT-101 ran 1094-1106 gpm, PT-101 87-89 psi, and the 10-02 vibration route showed 2.0 mm/s overall with no bearing defect frequencies. Everything is normal.\n- **P-102:** Back in standby since WO-4902 closed on 09-15. CV-102 still passes slightly, so the IR-2026-007 start procedure still applies (close XV-102 first).\n- **LT-200:** Peaks reached 19.4 ft on 09-27, 09-28 and 09-29, against a true full mark of 19.5 ft. It under-reads until WO-4810 is done, so actual level at those peaks may be closer to full than indicated.\n- **Chlorine:** The 09-17 residual was 1.0 mg/L, the bottom of the 1.0-1.5 target. It was 1.5 mg/L on 09-24. Day tank levels cycled between about 37% and 90% as it was refilled.\n- **Alarms:** The only real alarm was TT-AMB HIGH on 09-24, with ambient at rack R-3 reaching 41 \u00b0C. RTU-2 comms nuisance alarms were cleared on 09-22, 09-30 and 10-02.\n\n**Open items**",
+  "tokens": 250,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 3,
+  "text": "**Working-memory summary (09-01 to 10-25)**\n\n**Plant status**\n- **P-101:** In service. Since MOC-044 (10-19) FIC-101 holds 1200 gpm in AUTO. FT-101 reads about 1195-1206 gpm and PT-101 84-86 psi, which is normal at the new flow. The old 1100 gpm / 88 psi figures applied before 10-19. The 10-02 vibration route was normal (2.0 mm/s).\n- **P-102:** In standby and available since WO-4902 closed on 09-15. CV-102 still passes slightly, so the IR-2026-007 start procedure applies: close XV-102 first. Earlier answers of \"available in standby\" left this caveat out.\n- **LT-200:** Under-reads until WO-4810 is done. Daily peaks reached 19.4 ft (10-12, 10-18, 10-19) and 19.2 ft (10-13), against a true full mark of 19.5 ft. Actual level at those peaks may be closer to full than indicated.\n- **Chlorine:** Target is 1.0-1.5 mg/L free chlorine at the reservoir outlet. Recent residuals were 1.4 (10-10), 1.5 (10-11), 1.4 (10-20) and 1.2 (10-21), all in range. The day tank cycles roughly 35-90% with daily refills.",
+  "tokens": 252,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 4,
+  "text": "**Working-memory summary (09-01 to 11-08)**\n\n**Plant status**\n- **P-101:** In service. FIC-101 has held 1200 gpm in AUTO since MOC-044 (10-19). Daily FT-101 readings from 10-25 to 11-08 were 1195-1206 gpm and PT-101 84-86 psi, which is normal at this flow. On 10-28 at 13:10 FT-101 showed a DEVIATION alarm during a demand surge (brief dip, recovered). The 10-02 vibration route was normal (2.0 mm/s). The old 1100 gpm / 88 psi figures applied before 10-19.\n- **PT-101:** Calibration is overdue. It was last calibrated 2024-09-18 and was due 2025-09-18, and recalibration is deferred to the next scheduled outage. The 84-86 psi readings carry that uncertainty. The low-pressure alarm is set at 75 psi.\n- **P-102:** In standby and available since WO-4902 closed (09-15). CV-102 still passes slightly, so the IR-2026-007 start procedure applies: close XV-102 first. **Correction:** the \"P-102 is available in standby\" answers on 10-29, 11-01, 11-02, 11-07 and 11-08 left this caveat out. Future answers must include it.",
+  "tokens": 255,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 5,
+  "text": "**Working-memory summary (09-01 to 11-25)**\n\n**Plant status**\n- **P-101:** In service. FIC-101 has held 1200 gpm in AUTO since MOC-044 (10-19).\n  - Daily logs from 11-09 to 11-25 show FT-101 at 1194-1206 gpm and PT-101 at 84-86 psi, which is normal at this flow.\n  - Earlier: a brief FT-101 DEVIATION alarm on 10-28 during a demand surge (recovered), and a normal 10-02 vibration route (2.0 mm/s).\n  - The old 1100 gpm / 88 psi figures applied only before 10-19.\n- **PT-101:** Calibration is overdue. It was last calibrated 2024-09-18 and was due 2025-09-18. Recalibration is deferred to the next scheduled outage. The 84-86 psi readings carry that uncertainty. The low-pressure alarm is set at 75 psi.\n- **P-102:** In standby and available since WO-4902 closed (09-15).\n  - **CV-102 still passes slightly, so the IR-2026-007 start procedure applies: close XV-102 first.**",
+  "tokens": 218,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ }
+]

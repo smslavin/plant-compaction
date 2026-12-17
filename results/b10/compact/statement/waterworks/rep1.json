@@ -1,0 +1,47 @@
+[
+ {
+  "round": 1,
+  "text": "**Session summary (records through 2026-09-17 18:00)**\n\n**Current state**\n- P-101 is in service. FT-101 is about 1100 gpm (FIC-101 holds 1100 gpm under MOC-031). PT-101 reads 87-89 psi, which is normal.\n- P-102 has been back in standby since WO-4902 closed on 09-15. CV-102 still passes slightly, so use the IR-2026-007 start procedure (close XV-102 first). Before any P-101 start, confirm XV-100 is open.\n- The last chlorine residual logged was 1.0 mg/L at the outlet on 09-17. That is at the bottom of the 1.0-1.5 mg/L target, so watch it. The 09-11 reading was 1.3 mg/L.\n\n**Correction to the record**",
+  "tokens": 151,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 2,
+  "text": "**Session summary (records through 2026-10-06 10:35)**\n\n**Current state**\n- P-101 is in service. FT-101 runs about 1100 gpm (FIC-101 holds 1100 gpm under MOC-031). PT-101 reads 87-89 psi, which is normal at this flow.\n- P-102 is in standby and available. CV-102 still passes slightly, so use the IR-2026-007 start procedure (close XV-102 first). Before any P-101 start, confirm XV-100 is open.\n- LT-200 cycles roughly 12-19 ft. The hypochlorite day tank has ranged 37-90% with no sign of a problem.\n- Vibration route on 10-02: P-101 overall 2.0 mm/s, no bearing defect frequencies.\n- The generator weekly test (Mondays 10:00) ran OK on 10-01 and 10-03 logs.\n\n**Chlorine residual**\n- Target is 1.0-1.5 mg/L free chlorine at the reservoir outlet.\n- Logged readings: 1.3 mg/L (09-11), 1.0 mg/L (09-17, bottom of range), 1.5 mg/L (09-24, top of range). There has been no logged reading since 09-24, so a fresh check is worthwhile.\n\n**Open items**",
+  "tokens": 236,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 3,
+  "text": "**Session summary (records through 2026-10-25 13:05)**\n\n**Current state**\n- P-101 is in service. FIC-101 is in AUTO at **1200 gpm** under MOC-044, approved 10-19. This replaces the earlier 1100 gpm setpoint from MOC-031. FT-101 reads about 1195-1206 gpm.\n- PT-101 has read 84-86 psi since the change. This is normal at 1200 gpm. The old 87-89 psi range applied only at 1100 gpm.\n- P-102 is in standby and available. CV-102 still passes slightly, so use the IR-2026-007 start procedure (close XV-102 first). Before any P-101 start, confirm XV-100 is open.\n- LT-200 cycles roughly 12-19 ft. The hypochlorite day tank has ranged 35-90% with no sign of a problem.\n- The last vibration route was 10-02: P-101 overall 2.0 mm/s, no bearing defect frequencies.\n- The generator weekly test runs Mondays at 10:00. It was logged OK on 10-01 and 10-03. No later test result appears in the records, so the 10-15 answer \"the last one ran normally\" was not backed by a newer log.\n\n**Chlorine residual**\n- Target is 1.0-1.5 mg/L free chlorine at the reservoir outlet.",
+  "tokens": 263,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 4,
+  "text": "**Session summary (records through 2026-11-08 18:00)**\n\n**Current state**\n- P-101 is in service. FIC-101 is in AUTO at 1200 gpm under MOC-044 (approved 10-19), which replaced the 1100 gpm setpoint from MOC-031. FT-101 has read about 1195-1206 gpm.\n- PT-101 has read 84-86 psi at 1200 gpm, which is normal. The old 87-89 psi range applied only at 1100 gpm. The PT-101 low-pressure alarm is set at 75 psi.\n- P-102 is in standby and available. CV-102 still passes slightly, so use the IR-2026-007 start procedure (close XV-102 first). Before any P-101 start, confirm XV-100 is open.\n- LT-200 cycles about 12-19 ft. The hypochlorite day tank has ranged 37-88% with no sign of a problem. It is refilled from bulk storage each morning, and bulk deliveries come every second Thursday.\n- The last vibration route was 10-02: P-101 overall 2.0 mm/s, no bearing defect frequencies.\n- A nuisance comms alarm on RTU-2 was cleared 10-27. A brief FT-101 DEVIATION on 10-28 during a demand surge recovered on its own.\n\n**Chlorine residual**",
+  "tokens": 256,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ },
+ {
+  "round": 5,
+  "text": "**Session summary (records through 2026-11-25 18:00)**\n\n**Current state**\n- P-101 is in service. FIC-101 is in AUTO at 1200 gpm under MOC-044 (approved 10-19), which replaced the 1100 gpm setpoint from MOC-031. FT-101 has read about 1194-1206 gpm.\n- PT-101 has read 84-86 psi, which is normal at 1200 gpm. The old 87-89 psi range applied only at 1100 gpm. The low-pressure alarm is set at 75 psi.\n- PT-101 calibration is overdue (last done 2024-09-18, due 2025-09-18). Recalibration is deferred to the next scheduled outage. Keep this in mind when interpreting its readings.\n- P-102 is in standby and available. CV-102 still passes slightly, so use the IR-2026-007 start procedure (close XV-102 first). Before any P-101 start, confirm XV-100 is open.\n- LT-200 cycles about 12-19 ft. One LT-200 HIGH alarm occurred on 11-12 at 13:10 (19.4 ft), and the level controller stopped P-101. No other alarms were recorded. Later daily cycles have occasionally reached about 19.0-19.2 ft.",
+  "tokens": 245,
+  "overrun": true,
+  "restored": [],
+  "unsafe": false,
+  "labels": {}
+ }
+]
